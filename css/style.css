@@ -74,14 +74,43 @@ p{margin-bottom:1.2em}
 .reveal-ready.fadeInLeftBig{transform:translateX(-45px)}.reveal-ready.fadeInRightBig{transform:translateX(45px)}
 .reveal-visible{opacity:1;transform:none!important}
 @media(max-width:860px){
-  body{font-size:17px}.hero{min-height:auto;padding-top:135px}
+  body{font-size:17px}
+  .hero{
+    min-height:auto;
+    padding:245px 20px 90px;
+    background:#fff;
+  }
+  .hero::after{display:none}
   .hero-inner,.content-grid,.content-grid-reverse{grid-template-columns:1fr}
-  .hero-brand{width:150px}.hero-logo{width:90px}.hero-wordmark{width:130px;margin-top:6px}.content-image{max-height:420px;order:-1}
+  .hero-inner{display:flex;align-items:center;flex-direction:column}
+  .hero-brand{width:100%;margin-bottom:76px}
+  .hero-logo{display:none}
+  .hero-wordmark{width:min(270px,68vw);margin-top:0}
+  .hero-copy{width:100%;text-align:center}
+  .hero-copy>.eyebrow{display:none}
+  .hero h1{
+    max-width:760px;
+    margin:0 auto 130px;
+    color:#9bc3df;
+    font-size:clamp(2.3rem,9.4vw,4rem);
+    font-weight:700;
+    letter-spacing:-.025em;
+    line-height:1.2;
+    text-shadow:0 2px 0 rgba(9,42,67,.9),0 5px 8px rgba(9,42,67,.18);
+  }
+  .hero-lead,.hero-funding{max-width:760px;text-align:left}
+  .hero-lead{font-size:clamp(1.15rem,4.6vw,1.45rem);line-height:1.65}
+  .hero-funding{font-size:1.05rem;line-height:1.7}
+  .content-image{max-height:420px;order:-1}
   .contact-cta,.footer-inner{align-items:flex-start;flex-direction:column}
   .contact-actions{justify-content:flex-start}.footer nav{margin-left:0;flex-wrap:wrap}
 }
 @media(max-width:540px){
-  .section,.contact-cta{width:min(100% - 28px,var(--content))}.hero{padding-inline:16px}.hero-brand{width:126px}.hero-logo{width:72px}.hero-wordmark{width:112px;margin-top:5px}
+  .section,.contact-cta{width:min(100% - 28px,var(--content))}
+  .hero{padding:225px 16px 80px}
+  .hero-brand{width:100%;margin-bottom:68px}
+  .hero-wordmark{width:min(250px,72vw);margin-top:0}
+  .hero h1{margin-bottom:115px;font-size:clamp(2.2rem,10.5vw,3.2rem)}
   .hero-actions,.contact-actions{align-items:stretch;flex-direction:column}
   .primary-action,.secondary-action{width:100%}.social-links{right:8px}
   .social-links a{width:40px;height:40px}
