@@ -1,0 +1,9 @@
+.parallax1,.parallax2,.parallax3{position:relative;width:100%;background-position:center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed}
+.parallax1{min-height:760px;background-image:linear-gradient(rgba(4,28,43,.76),rgba(4,28,43,.82)),url("../img/cosmic.jpg")}
+.parallax2{min-height:520px;background-image:linear-gradient(rgba(3,27,39,.34),rgba(3,27,39,.62)),url("../img/thailand.jpg")}
+.parallax3{min-height:470px;background-image:linear-gradient(rgba(3,27,39,.35),rgba(3,27,39,.64)),url("../img/brick.jpg")}
+.parallax-break{display:grid;padding:40px 20px;place-items:center}
+.parallax-caption{width:min(100%,800px);padding:clamp(28px,5vw,55px);border:1px solid rgba(255,255,255,.5);border-radius:24px;background:rgba(3,27,39,.58);color:#fff;text-align:center}
+.parallax-caption h2,.parallax-caption .eyebrow{color:#fff}.parallax-caption h2{margin-bottom:0}
+@media(max-width:1024px),(hover:none){.parallax1,.parallax2,.parallax3{background-attachment:scroll}.parallax1{min-height:auto}.parallax2,.parallax3{min-height:360px}}
+@media(prefers-reduced-motion:reduce){.parallax1,.parallax2,.parallax3{background-attachment:scroll}}

@@ -1,0 +1,13 @@
+.faq-section{padding:clamp(80px,10vw,140px) 20px}.parallax-overlay{width:min(100%,var(--content));margin-inline:auto}
+.section-heading-light h2,.section-heading-light .eyebrow{color:#fff}
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}.faq-item h3{margin:0}
+.button{position:relative;width:100%;min-height:86px;padding:18px 58px 18px 22px;border:1px solid rgba(255,255,255,.5);border-radius:18px;background:rgba(255,255,255,.94);color:var(--navy);cursor:pointer;font-size:1rem;font-weight:750;line-height:1.35;text-align:left;box-shadow:0 12px 30px rgba(1,17,27,.18);transition:.2s ease}
+.button:hover,.button:focus-visible,.button[aria-expanded=true]{background:var(--blue-soft);color:var(--navy);transform:translateY(-2px);box-shadow:0 16px 34px rgba(1,17,27,.24)}
+.button[aria-expanded]::after{position:absolute;top:50%;right:22px;color:var(--blue);content:"+";font-size:1.8rem;font-weight:400;line-height:1;transform:translateY(-52%);transition:transform .3s ease}
+.button[aria-expanded=true]::after{transform:translateY(-52%) rotate(45deg)}
+[id^=myDIV]{display:none}
+[id^=myDIV].answer-panel{display:block!important;max-height:0;margin:0 8px;padding:0 22px;overflow:hidden;border:0 solid rgba(255,255,255,.45);border-radius:0 0 16px 16px;background:rgba(255,255,255,.95);color:#263b44;opacity:0;transform:translateY(-8px);transition:max-height .48s ease,opacity .3s ease,transform .35s ease,padding .35s ease,margin .35s ease,border-width .1s ease}
+[id^=myDIV].answer-panel p{margin:0}
+[id^=myDIV].answer-panel.is-open{margin-top:6px;padding:22px;border-width:1px;opacity:1;transform:translateY(0)}
+@media(max-width:760px){.faq-grid{grid-template-columns:1fr}.button{min-height:74px}}
+@media(prefers-reduced-motion:reduce){.button,.button::after,[id^=myDIV].answer-panel{transition-duration:.01ms!important}}
