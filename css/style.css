@@ -144,7 +144,7 @@ p{margin-bottom:1.2em}
   .hero-lead,.hero-funding{max-width:760px;text-align:left}
   .hero-lead{display:block;font-size:clamp(1.15rem,4.6vw,1.45rem);line-height:1.65}
   .hero-funding{font-size:1.05rem;line-height:1.7}
-  .mobile-building-parallax{display:block;width:min(calc(100% - 32px),560px);height:auto;aspect-ratio:4/3;margin:0 auto 42px;border-radius:24px;background-image:linear-gradient(rgba(3,27,39,.04),rgba(3,27,39,.1)),url("../img/shp-building-mobile-parallax.webp");background-position:center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed;box-shadow:var(--shadow)}
+  .mobile-building-parallax{display:block;width:min(calc(100% - 32px),560px);height:auto;aspect-ratio:4/3;margin:0 auto 42px;border-radius:24px;background-image:linear-gradient(rgba(3,27,39,.04),rgba(3,27,39,.1)),url("../img/shp-building-mobile-parallax.webp");background-position:center bottom;background-repeat:no-repeat;background-size:cover;background-attachment:scroll;box-shadow:var(--shadow)}
   .inline-apply-after-collage{display:none}
   .life-intro{width:100%;padding:0}
   .life-collage{width:100%;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
