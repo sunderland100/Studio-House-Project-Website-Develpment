@@ -1,536 +1,184 @@
-
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta http-equiv="X-UA-Compatible" content="ie=edge">
-      <title>Studio House Project</title>
-      <link rel="shortcut icon" type="image/ico" href="img/studio.ico" />
-      <link rel="apple-touch-icon" href="/apple-touch-icon.ico">
-      <link rel="stylesheet" href="css/studio2.css">
-      <link rel="stylesheet" href="css/icons.css">
-      <link rel="stylesheet" href="css/contact.css">
-      <link rel="stylesheet" href="css/menu.css">
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
-      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-      <link rel="stylesheet" href="css/footer.css">
-      <link rel="stylesheet" href="css/animate.css" type="text/css">
-
-  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.1/dist/jquery.slim.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
-
-     <style>
-
-     .parallax1, .parallax2, .parallax3 {
-  
-    /* Set a specific height */
-    min-height: 20px;
-    min-width: 100%'' 
-
-    /* Create the parallax scrolling effect */
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-@media (min-width:1024px) {
-
- .parallax1{
-   
-    position: relative;
-    top: 10px;
-    background-image: url("img/leaf2.jpg");
-    background-position: center;
-    background-repeat: no-repeat;
-
-
-
-    min-height: 500px; 
-
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;   
-} 
-}
-
-</style>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life at Studio House Project | Residential Recovery</title>
+<meta name="description" content="Explore induction, daily life, group work and the recovery journey at Studio House Project in Nottingham.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b5f76">
+<link rel="canonical" href="https://www.studiohouseproject.org.uk/life.html">
+<link rel="icon" href="img/studio.ico" sizes="any">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="css/style.css?v=20261207-6">
+<link rel="stylesheet" href="css/menu.css?v=20261207-4">
+<link rel="stylesheet" href="css/pages.css?v=20261207-6">
 </head>
-
-<!-- Google Analytics -->
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-122996685-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-122996685-1');
-</script>
-
-<body>
-
-<!-- START ALL NAVIGATION --> 
-
-<div class="wrapper">
-
-<!-- mobile navigation -->
-
-<div class="mobile-display">
-<nav id='menu' class="content">
-  <div class="logo-image">
-            <img src="img/logo_small.png" class="img-fluid">
-  </div>
- <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>  
-  <ul>
-   
-     <li><a href='index.html'>Home</a>
-      
-    </li>
-
-
-
-    <li><a class='dropdown-arrow' href='http://'>Studio Life</a>
-      <ul class='sub-menus'>
-        <li><a href="life.html">Induction</a></li>
-        <li><a href="life.html#studio">The Studio Day</a></li>
-        <li><a href="life.html#groups">Groups</a></li>
-        <li><a href="life.html#journey">Studio Journey</a></li>
-      </ul>
-    </li>
-     <li><a href="http://gatewaytrust.org.uk">Gate Way Trust</a></li>
-    <li><a href="referral.html">Apply to Studio House Project</li>
-    <li><a href="contact.html">Contact</li>
-    <li><a class='dropdown-arrow' href='http://'>Other</a>
-      <ul class='sub-menus'>
-        <li><a href="volunteering.html">Volunteering</a></li>
-        <li><a href="link.html">Links</a></li>
-        <li><a href="testimonial.html">Testimonials</a></li>
-        <li><a href="resource.html">Resources</a></li>
-        <li><a href="legal.html">GDPR</a></li>    
-      </ul>
-    </li>
-  </ul>
-</nav>
-</div>
-
-<!-- desktop navigation -->
-
-<div class="desktop-display">
-
-<nav id='menu' class="content">
-
-  <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>  
-  <ul>
-   
-     <li><a href='index.html'>Home</a>
-      
-    </li>
-
-
-
-    <li><a class='dropdown-arrow' href='http://'>Studio Life</a>
-      <ul class='sub-menus'>
-        <li><a href="life.html">Induction</a></li>
-        <li><a href="life.html#studio">The Studio Day</a></li>
-        <li><a href="life.html#groups">Groups</a></li>
-        <li><a href="life.html#journey">Studio Journey</a></li>
-      </ul>
-    </li>
-    <li><a href="http://gatewaytrust.org.uk">Gate Way Trust</a></li>
-    <li><a href="referral.html">Apply to Studio House Project</li>
-    <li><a href="contact.html">Contact</li>
-    <li><a class='dropdown-arrow' href='http://'>Other</a>
-      <ul class='sub-menus'>
-        <li><a href="volunteering.html">Volunteering</a></li>
-        <li><a href="link.html">Links</a></li>
-        <li><a href="testimonial.html">Testimonials</a></li>
-        <li><a href="resource.html">Resources</a></li>
-        <li><a href="legal.html">GDPR</a></li>    
-      </ul>
-    </li>
-         <a href="tel:+441158550591"><p class='white navbar-brand pull-right'><img class="navbar-brand pull-right shrink2" src="img/mobile3.png" alt="call us"></a>
-  </ul>
-</nav>
-</div>
-
-<!-- END ALL NAVIGATION -->
-
-<!-- Mobile -->
-
-<br>
-<div class="mobile-display">
-  <div class="space2"></div>
-    <a href="tel:+441158550591"><img class='shrink' src="img/mobile.jpg"></a>
-    <div class="container-fluid">
-      <div class="col-md-12" align='center'>
-        <img class="banner" src="img/pn_small.png"> 
-        <br>   
-      </div>
-    </div>
-    <div class="row move"> 
-      <div class="col-md-12">
-        <h3 class="big" align="center">Life at Studio House Project</h3>
-
-      </div>
-    </div>
-  </div>
-
-<!-- Desktop -->
-  
-<div class="desktop-display">
-  <div class="space"></div>
-    <div class="container-fluid">
-      <div class="row wow fadeInUp delay-06s">
-        <div class="col-md-2">
-        <img align="center" src="img/logo.png">
-        </div>
-        <div class="col-md-8">
-        <h1 class="big" align="center">Life at Studio House Project</h1>
-
-        </div>
-        <div class="col-md-2">
-        <img align="center" src="img/project name.png"></div>
-        </div>
-      </div>
-    </div>
-
-  <div class="parallax1">
-     <div class="caption">
-          <span class="border" style="background-color:transparent;font-size:28px;color: #f7f7f7;text-shadow: 2px 2px 3px #000000;border-radius: 12.5%;">The Journey Through Studio House Project</span>
-      </div>
-  </div>
-
-<!-- The social media icon bar -->
-
-<div class="icon-bar display">
-
-   <a href="https://www.facebook.com/StudioHouseProject23/" target="_blank" class="facebook"><i class="fa fa-facebook"></i></a> 
-   <a href="https://www.instagram.com/studiohouseproject/" target="_blank" class="instagram"><i class="fa fa-instagram"></i></a>
-  
-
-</div>
-
-<div class="mobile-display">
-  <!-- social media icon bar -->
-
-<div class="icon-bar">
-
-  <a href="https://www.facebook.com/StudioHouseProject23/" target="_blank" class="facebook"><i class="fa fa-facebook"></i></a> 
-  <a href="https://www.instagram.com/studiohouseproject/" target="_blank" class="instagram"><i class="fa fa-instagram"></i></a>
-</div>
-</div>
-  
-<!-- copy -->
-
-    <div class="container-fluid">
-      <div class="move2"></div>  
-      <div class="row wow fadeInUp delay-06s">
-        <div class="col-md">
-
-        <p class="indent">
-
-        Change is a daunting prospect.  But change in recovery is <b>everything. </b>Feeling both excited and anxious is entirely natural but you won't be alone. It will also be normal to have a thousand questions, and all the while you'll be tentatively looking around you, seeing new faces and wondering if you made the right decision. Don't worry, you have! </p>
-
-        <p class="indent">
-
-        You'll also be given a copy of your Service Agreement which you'll read and sign. This is a contract between you and Studio House Project detailing our expectations of you, the resident. It will also address the finer points and details of life at Studio House Project (not included here), such as personal laundry, when residents get their mobile phones back (typically after 6 weeks), and visiting arrangements (no visits in the first two weeks).</p>
-        
-        <p class="indent">
-
-        You'll be shown to your room and given the opportunity to settle in. You'll also be given pens and a couple of notebooks, one of which will be your journal - as alien a concept this may be to you, journalling will turn out to be your best friend - and you will make a lot of notes too! You will also be given fresh bed linen and essential bathroom items like soap and toothpaste. </p>
-
-        <p class="indent">
-
-        After a while, you'll be encouraged to come down and meet your peers. Don't be surprised by the friendliness; it's all very real and straight from the heart. Your peers will be the ones to answer your real questions. You'll get to see the structure of groups, and the way there seems to be a team ethic and order to the way we do things together. Above all, relax. Your journey has begun, and know that you are in a safe place. Welcome to the journey.</p>
-
-       <p class="indent">
-
-        As mentioned earlier, your <b>Service Agreement</b> will have more specific detail, but you will have a regular weekly laundry slot and your dietary needs will be met when we do the weekly shop. Very often, we have charities that donate items of clothing which are offered to those most in need first.</p>
-<br>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="container-fluid">
-    <div class="move2"></div>
-      <div class="row wow fadeInUp delay-06s">
-        <div class="col-md"> 
-        <p class="indent">
-        <a id="studio"> 
-        <p class="heading">
-            The Studio Day </p> 
-
-        <p class="indent">
-
-        The Studio Day is best defined as 'The Programme'. The emphasis is that Studio House Project is a community; here we live together, and support each other - it is peer led. There will be periods in the day where you will be cleaning and cooking, and attending the various groups (below). We'll have a morning meeting which consists of a daily reading from books such as the Narcotics Anonymous 'Just for Today' <b>(JFT)</b> book, and sharing back on the daily message with principles in mind.</p>
-        
-         <p class="indent">
-
-        Evening time is generally free time, except for the two evenings where we attend a weekly fellowship meeting of either Narcotics Anonymous (NA) or Alcoholics Anonymous (AA). Once per month we hold an in-house meeting with a visiting representative of Cocaine Anonymous (CA). Every evening we have <b>Reflections</b> - a space where we all share back on our day - the challenges it brought, the things we learned and achieved - what we liked and what we didn't like. Reflections is followed by medication and then bed. There is also a local shop run in the evenings when there is no fellowship meeting.</p>
-
-        <p class="indent">
-       
-        This would be considered a typical daily structure of life at Studio House Project, although Tuesday is entirely devoted to skills which you will be doing for the whole day. Skills sessions consists of activities that provide opportunities to learn or improve your skills in a variety of things including arts &amp; crafts, cooking, gardening, household maintenance - even bushcraft! </p>
-
-        <p class="indent">
-
-        At weekends, you get a bit of a lie in! We still have the morning meeting and breakfast will be a full English on Saturday. The weekend day consists of free time where residents can relax, watch films, read and entertain visitors. For those eligible (after two weeks), there is an accompanied shop run to ASDA or ALDI, and as your journey through the pogramme progresses, you will be given added responsibilities and freedoms such as extended visiting rights, meaning you can go 'off project' with your friends and family.</p>
-        
-        </div>       
-      </div>
-    </div>
-<br><br>  
-
-  <!-- timetable -->
-  
-    <div class="move2"></div>
-      <div class="row wow fadeInUp delay-06s">
-        <div class="col-md-12" align="center">
-          <h2>The Programme</h2>
-          <img class="dayp" src="img/day7.jpg">                   
-          <img class="graphic" src="img/SHP.png">  
-      </div>
-    </div>
-<br><br>   
-    <div class="row">
-        <div class="col-md">     
-        <a id="groups">
-        <p class="heading">
-        Group Work</p>
-
-        <p class="indent">
-          
-
-         During your time at Studio House Project, you will Learn about addiction and recovery in relation to your own life experience. Much of your learning will come from group work. Group work provides a holistic and personal approach. Founded in honesty and connection, this is where you begin to learn about the tools of recovery - what they are, what they do and how and when to use them. This is where you begin your journey of self discovery; where you will begin to unravel your past. This is where we explore the very nature of what got us into addiction in the first place. It takes a great deal of courage to do this, for we need to get vulnerable; but we are not judged and we are not alone - and we are wholly supported. A great deal of healing happens in groups. There are many paths to recovery and each person's recovery is different. Our groups are designed to expose you to as many of these methods as possible. </p>
-
-        <br><br>
-
-        </div>
-      </div>
-    </div>
-
-    <div class="container">
-      <div class="row wow fadeInUp delay-06s">
-          <div class="col-xs-6 col-sm-6 col-lg-4 block-f">
-            
-
-            <b>Feelings</b><br><br>Our inability to handle or process emotions is prevalent in active addiction, meaning we often wore masks or displayed behaviours to hide how we really felt. In this group, we explore and learn to unravel our feelings, to make sense of them and how they play a vital role in the balance our emotional state. 
-          </div>
-
-
-          <div class="col-xs-6 col-sm-6 col-lg-4 block-b">
-
-
-            <b>Peer to Peer Group</b><br><br>Our actions have consequences - and the Peer to Peer Group is a weekly group where we are actively encouraged to challenge our behaviours in a safe group environment. Often our behaviours have impacted us negatively in the past and this is an opportunity to see how others see us, so we can reflect on how we may wish to change.
-          </div>
-
-          <div class="col-xs-6 col-sm-6 col-lg-4 block-c">
-
-
-            <b>Specialised Groups</b><br><br>This will include groups on such subjects as ACT - or Acceptance and Commitment Therapy. This group is a model or tool to look at our behaviours and encourage us to pause before we act. In life, we have things that we value, and this model looks at whether our actions will have consequences toward that value or away from that value.
-
-
-      </div>
-    </div>
-  </div>
-<br>
-
-    
-
-    <div class="container">
-
-      <div class="row wow fadeInUp delay-06s">
-
-          <div class="col-xs-6 col-sm-6 col-lg-4 block-d"><b>Holistics</b><br><br>
-
-            Life is all about balance, so alongside the more academic subjects, we also include in the programme practising mindfulness. Mindfulness involves
-            breathing methods, guided imagery, and other practices to relax the body and mind
-            and help reduce stress. We also practise Meditation, which is about learning the ability to be present; to rest in the here and now, and be fully engaged with whatever we’re doing in the moment. Often, as addicts, we find this very hard to do, but through engaging, we can achieve a state of calm and serenity. 
-          </div>
-
-          <div class="col-xs-6 col-sm-6 col-lg-4 block-e"><b>Train, Don't Complain</b><br><br> We are big believers in the physical aspect of recovery, which in turn helps to build up mental stability too. So we incorporate circuit training to include all physical abilities. This develops an individual's cardiovascular system which not only builds up our physical strength and resistance, but facilitates mental stabiltity too We also attend a local boxing club, run by Active Choices where we get to train with professional coaches, which improves agility, skill, and is a good platform to unload any pent up frustrations.
-
-            
-          </div>
-
-          <div class="col-xs-6 col-sm-6 col-lg-4 block-f"><b>Introduction to Stepwork</b><br><br> 
-
-            Many people have found recovery through 12 Step fellowships, such as Alcoholics Anonymous, Cocaine Anonymous or Narcotics Anonymous. This group serves to help you better understand the 12 Steps - being open minded, honest and willing, through coming to terms with our past, to maintaining what we practise on a daily basis in all of our affairs.
-          </div>
-      </div>
-    </div>    
-
-<br><br>
-
-      <div class="container-fluid"> 
-        <div class="row wow fadeInUp delay-06s">
-          <div class="col-md">
-        <a id="journey">
-        <p class="heading">
-        The Studio House Project Journey</p>
-
-        <p class="indent">
-
-        is your time with us at Studio House Project. All staff and volunteers have either come through the programme here or at a rehabilitation facility with a similar approach. Therefore, all staff and volunteers were at some time, deep in active addiction themselves. They have been where you are. That is always worth remembering. If you accept the programme, are committed and willing to change, are willing to engage and do the suggested work, then you <b>will</b> grow. This is your journey. It will be both challenging and rewarding. Your peers will notice the change in you, and you will <i>feel </i>the change in you.</p>
-        
-        <p class="indent">
-
-        You will be assigned a 1:1 key-worker who will work with you closely throughout your journey. During this time, they will periodically give you 'written works' that are staged questions / reflections based on what you know now, what you have learned, and how you can apply the principles of recovery in your life. All theory without practice is of no use unless you apply what you have learned to direct aspects of your life - recovery is a journey of self discovery - re-learning who you are, your <i>identity</i>. At first, these assignments are shared honestly and in depth with your key-worker, who after an honest conversation will assess if they feel that you have shown sufficient understanding of that level to be given the next written assignment, and so on. </p>
-
-       <p class="indent">
-
-        Written works continue throughout your Studio House Project Journey. When it is considered that you have shown sufficient depth and understanding of recovery, you will be able to enjoy privileges such as time away from project, and being able to go out to a voluntary position within the community.</p>
-
-
-
-         <div class="col-md-12" >        
-          <img class="graphic" src="img/SHP.png">
-        </div>  
-
-       <p class="indent">
-
-<br>
-        As scary as all of this may sound, it is utterly achievable if you have put the work in. You will know (and so will we), if this is the case. The feelings of accomplishment and boost to self esteem this gives a resident, are second to none; they are real achievements. And you will begin to carry yourself in a way you never thought possible. And this demeanour is visible to everyone you meet - your friends, your family, your fellows -  anywhere and everywhere you go, because you are beginning to speak and practise the language of recovery - and it feels great!</p>
-
-        <p class="indent">
-
-        We now run an Aftercare programme that will support you in your next steps after completing the Programme. This includes temporary accommodation (up to 6 months) in one of our follow-on properties and support in finding a permanent, suitable place to live (if you need this), as well as help with maintaining your recovery, structuring your week, support with volunteering or accessing training, or anything else you need support with.</p>
-
-    
-     </div>
-   </div>
- </div>
- 
-<!-- mobile display images -->
-
-<div class="mobile-display">
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-xs-12">
-        <div class="photo2">
-          <img src="img/lift.jpg" alt="photo" />
-        </div>
-      </div>
-    </div>
-<br>
-     <div class="row">
-      <div class="col-xs-12">
-        <div class="photo2">
-          <img src="img/sakey.jpg" alt="photo" />
-        </div>
-      </div>
-    </div>
-<br>
-    <div class="row">
-      <div class="col-xs-12">
-        <div class="photo2">
-          <img src="img/gard1.jpg" alt="photo" />
-        </div>
-      </div>
-    </div>
-<br>
-    <div class="row">
-      <div class="col-xs-12">
-        <div class="photo2">
-          <img src="img/gard2.jpg" alt="photo" />
-        </div>
-      </div>
-    </div>
-<br>
-    <div class="row">
-      <div class="col-xs-12">
-        <div class="photo2">
-          <img src="img/seed.jpg" alt="photo" />
-        </div>
-      </div>
-    </div>
-<br>
-    <div class="row">
-      <div class="col-xs-12">
-        <div class="photo2">
-          <img src="img/pond.jpg" alt="photo" />
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+<body class="inner-page life-page">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<nav id="menu" class="site-nav" aria-label="Main navigation">
+<a class="brand" href="index.html">
+<img src="img/logo_small.png" alt="" width="100" height="125">
+<span>Studio House Project</span>
 </a>
+<input type="checkbox" id="responsive-menu" aria-label="Open navigation menu">
+<label class="menu-toggle" for="responsive-menu">
+<span class="sr-only">Menu</span>
+</label>
+<ul class="main-menu">
+<li>
+<a href="index.html">Home</a>
+</li>
+<li>
+<a href="life.html" aria-current="page">Studio Life</a>
+</li>
+<li>
+<a href="https://www.gatewaytrust.org.uk/">Gateway Trust</a>
+</li>
+<li>
+<a href="referral.html">Apply to Studio House Project</a>
+</li>
+<li>
+<a href="contact.html">Contact</a>
+</li>
+<li>
+<button class="dropdown-arrow" type="button">Other</button>
+<ul class="sub-menus">
+<li>
+<a href="testimonial.html">Testimonials</a>
+</li>
+<li>
+<a href="legal.html">GDPR</a>
+</li>
+</ul>
+</li>
+</ul>
+<div class="nav-actions">
+<a class="nav-phone" href="tel:+441158550591" aria-label="Call Studio House Project on 0115 855 0591">
+<svg aria-hidden="true" viewBox="0 0 24 24">
+<path d="M7.1 2.8 4.4 4.1c-1 .5-1.5 1.6-1.2 2.7 1.7 6.6 7 11.9 13.6 13.6 1.1.3 2.2-.2 2.7-1.2l1.3-2.7c.4-.8.1-1.8-.7-2.3l-3.3-2c-.7-.4-1.6-.3-2.2.3l-1.4 1.4a15.2 15.2 0 0 1-4.8-4.8l1.4-1.4c.6-.6.7-1.5.3-2.2l-2-3.3c-.5-.8-1.5-1.1-2.3-.7Z" fill="currentColor"/>
+</svg>
+<span class="nav-phone-text">0115 855 0591</span>
+</a>
+<a class="nav-donate" href="donate.html" aria-label="Donate to Studio House Project"><img src="img/donate2.png" alt="Donate" width="200" height="69"></a>
 </div>
-<br>
-  <div class="row wow fadeInUp delay-06s" align="center">
-       <div class="col-md-2" ></div>
-        <div class="col-md-8">
-         <h2 align="center"><i>"Reach out today to begin your journey"</i></h2>
-<br>         
-         <div class="mobile-display">
-       <a href="tel:+441158550591"><img class='shrink' src="img/mobile.jpg"></a>
-          </div>
-        <div class="col-md-2" ></div>
-      </div>
-     </div>
-    </div>
-  </div>
-<br>  
-  <footer class="footer">
-      <div class="container">
+</nav>
+</header>
+<main id="main-content">
+<section class="page-hero">
+<div class="page-hero-inner">
+<div class="page-lockup page-brand-lockup life-page-lockup">
+<img src="img/logo.png" alt="" width="160" height="200">
+<img src="img/project-name-hero.png" alt="Studio House Project" width="271" height="200">
+</div>
+<p class="eyebrow life-tagline">Living recovery together</p>
+<h1>Life at Studio House Project</h1>
+</div>
+</section>
+<div class="page-main">
+<section id="induction" class="split-section">
+<div>
+<p class="section-kicker">Arriving at Studio</p>
+<h2 class="life-section-title">Induction</h2>
+<p class="prose-lead">Change can feel daunting. Excitement, anxiety and a thousand questions are entirely natural.</p>
+<p>You will receive and sign your Service Agreement, which explains the expectations and practical details of life at Studio House Project—including laundry, phone access and visiting arrangements.</p>
+<p>You will be shown to your own room, given fresh bed linen, basic bathroom items, pens and notebooks. One will become your journal: something that may feel unfamiliar at first, but often becomes a trusted part of the journey.</p>
+<p>When you meet your peers, their welcome is genuine. They will help answer the real questions, show you how groups work and introduce you to the shared structure of the house. You are in a safe place, and your journey has begun.</p>
+</div>
+<img src="img/shp-life-collage.webp" alt="Activities and community life at Studio House Project" width="2000" height="1125">
+</section>
+<section id="studio-day" class="prose">
+<p class="section-kicker">Daily community life</p>
+<h2 class="life-section-title">The Studio Day</h2>
+<p class="prose-lead">The programme is not something that happens around community life. Community life is the programme.</p>
+<p>Residents live together, support one another and take part in cleaning, cooking and structured groups. The morning begins with a meeting, often including a reading such as Narcotics Anonymous’ <em>Just for Today</em>, followed by reflection on the message and its principles.</p>
+<p>Evenings are generally free apart from fellowship meetings. Residents attend weekly Narcotics Anonymous or Alcoholics Anonymous meetings, and a Cocaine Anonymous representative visits monthly. Every evening ends with Reflections: a shared look at the day’s challenges, learning and achievements.</p>
+<p>Tuesdays are devoted to skills such as arts and crafts, cooking, gardening, household maintenance and bushcraft. Weekends have a gentler rhythm, with a later start, shared breakfast, visitors and supported shopping. As residents progress, they gain greater responsibility and freedom, including time away with friends and family.</p>
+</section>
+<section class="prose programme-section">
+<p class="section-kicker">Structure with purpose</p>
+<h2 class="life-section-title">A full and varied programme</h2>
+<img class="programme-image" src="img/day.jpg" alt="Weekly timetable for life at Studio House Project" width="1447" height="2048">
+<p>The weekly structure balances learning, practical skills, physical activity, reflection, fellowship and ordinary responsibilities. It is designed to help residents practise recovery in real relationships and real situations.</p>
+<p>Dietary needs are included in the weekly shop, residents have a regular laundry slot and donated clothing is offered first to those who need it most.</p>
+</section>
+<section id="groups">
+<div class="section-heading">
+<p class="section-kicker">Honesty, courage and connection</p>
+<h2 class="life-section-title">Group work</h2>
+<p>Groups help residents understand addiction through their own life experience, learn practical recovery tools and begin the demanding work of self-discovery without judgement or isolation.</p>
+</div>
+<div class="group-grid">
+<article class="group-card">
+<h3>Feelings</h3>
+<p>Learning to identify, process and communicate emotions that were previously hidden behind masks, avoidance or destructive behaviour.</p>
+</article>
+<article class="group-card">
+<h3>Peer to Peer</h3>
+<p>A safe weekly space to challenge behaviour, understand its impact on others and reflect honestly on what needs to change.</p>
+</article>
+<article class="group-card">
+<h3>Specialised groups</h3>
+<p>Approaches such as Acceptance and Commitment Therapy help residents pause, examine choices and act towards the things they value.</p>
+</article>
+<article class="group-card">
+<h3>Holistics</h3>
+<p>Mindfulness, breathing, guided imagery and meditation build the ability to be present, reduce stress and find calm.</p>
+</article>
+<article class="group-card">
+<h3>Train, Don’t Complain</h3>
+<p>Inclusive circuit training and boxing develop fitness, stability, confidence and a constructive outlet for frustration.</p>
+</article>
+<article class="group-card">
+<h3>Introduction to stepwork</h3>
+<p>An open-minded introduction to the Twelve Steps, including honesty, willingness, facing the past and practising recovery principles daily.</p>
+</article>
+</div>
+</section>
+<section id="journey" class="medallion">
+<p class="eyebrow">The Studio journey</p>
+<p>Staff and volunteers understand the journey because they have lived through addiction and recovery themselves. Every resident is assigned a key worker and completes reflective written work that turns learning into practice.</p>
+<p>As understanding and responsibility grow, residents earn greater freedom, spend time away from the project and may begin voluntary work in the wider community. Recovery becomes not simply something understood, but something lived.</p>
+<div class="page-actions">
+<a class="page-button" href="referral.html">Apply to Studio House Project</a>
+<a class="page-button" href="testimonial.html">Testimonials</a>
+</div>
+</section>
 
-        <p align="center"><b>&copy; 2025 Studio House Project</a>
-         <p align="center">Studio House Project is supported by <a class="guardian" href="http://www.gatewaytrust.org.uk">Gate Way Trust</a> Registered Charity Number 1208039</p>
-      
-        </div>    
-      </div>
+</div>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<img src="img/logo_small.png" alt="" width="60" height="75">
+<nav class="social-links" aria-label="Studio House Project social media">
+<a class="social-facebook" href="https://www.facebook.com/StudioHouseProject23/" target="_blank" rel="noopener noreferrer" aria-label="Studio House Project on Facebook">
+<svg aria-hidden="true" viewBox="0 0 24 24">
+<path d="M14.2 8.2V6.5c0-.8.6-1 1.1-1h2.8V1.2L14.3 1C10.5 1 9 3.3 9 6v2.2H6.5V13H9v10h5.2V13h3.5l.6-4.8h-4.1Z" fill="currentColor"/>
+</svg>
+</a>
+<a class="social-instagram" href="https://www.instagram.com/studiohouseproject/" target="_blank" rel="noopener noreferrer" aria-label="Studio House Project on Instagram">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+<rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" stroke="currentColor" stroke-width="2"/>
+<circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="2"/>
+<circle cx="17.7" cy="6.5" r="1.15" fill="currentColor"/>
+</svg>
+</a>
+</nav>
+<div>
+<p>
+<strong>&copy; 2026 Studio House Project</strong>
+</p>
+<p>Supported by <a href="https://www.gatewaytrust.org.uk/">Gate Way Trust</a>. Registered Charity Number 1208039.</p>
+</div>
+<nav aria-label="Footer navigation">
+<a href="contact.html">Contact</a>
+<a href="legal.html">Privacy and GDPR</a>
+</nav>
+</div>
 </footer>
-</div>
-
-
-
- 
-
-
-
-<!-- scroll -->
-
-  <a id="client"></a> 
-<a href="#" id="scrollup">Scroll</a>
-<script type="text/javascript">
-  $(document).ready(function(){ 
-
-  $(window).scroll(function(){
-      if ($(this).scrollTop() > 100) {
-          $('#scrollup').fadeIn();
-      } else {
-          $('#scrollup').fadeOut();
-      }
-  }); 
-
-  $('#scrollup').click(function(){
-      $("html, body").animate({ scrollTop: 0 }, 400);
-      return false;
-  });
-
-});
-
+<a href="#main-content" id="scrollup" aria-label="Back to the top">↑</a>
+<script src="js/script.js?v=20261204-2">
 </script>
-
-<!-- animation -->
-
- <script type="text/javascript" src="js/wow.js"></script>
-    <script>
-    wow = new WOW(
-      {
-        animateClass: 'animated',
-        offset:       100
-      }
-    );
-    wow.init();
-    </script>
- 
-<script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>
-<script language="javascript" src="js/jquery-1.11.1.min.js"></script>
- 
 </body>
 </html>

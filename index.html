@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- SHP DEV definitive build: 4 December 2026 -->
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
@@ -20,10 +21,11 @@
   <meta property="og:image:alt" content="Residents and staff enjoying activities at Studio House Project">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/studio.ico" sizes="any">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/menu.css">
-  <link rel="stylesheet" href="css/cards.css">
-  <link rel="stylesheet" href="css/parallax.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/style.css?v=20261207-15">
+  <link rel="stylesheet" href="css/menu.css?v=20261207-4">
+  <link rel="stylesheet" href="css/cards.css?v=20261207-11">
+  <link rel="stylesheet" href="css/parallax.css?v=20261207-3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,32 +73,28 @@
       <label class="menu-toggle" for="responsive-menu"><span class="sr-only">Menu</span></label>
       <ul class="main-menu">
         <li><a href="index.html" aria-current="page">Home</a></li>
-        <li>
-          <a class="dropdown-arrow" href="life.html">Studio Life</a>
-          <ul class="sub-menus">
-            <li><a href="life.html">Induction</a></li>
-            <li><a href="life.html#studio">The Studio Day</a></li>
-            <li><a href="life.html#groups">Groups</a></li>
-            <li><a href="life.html#journey">Studio Journey</a></li>
-          </ul>
-        </li>
-        <li><a href="https://www.gatewaytrust.org.uk/">Gate Way Trust</a></li>
+        <li><a href="life.html">Studio Life</a></li>
+        <li><a href="https://www.gatewaytrust.org.uk/">Gateway Trust</a></li>
         <li><a href="referral.html">Apply to Studio House Project</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li>
-          <a class="dropdown-arrow" href="resource.html">Other</a>
+          <button class="dropdown-arrow" type="button">Other</button>
           <ul class="sub-menus">
-            <li><a href="volunteering.html">Volunteering</a></li>
-            <li><a href="link.html">Links</a></li>
             <li><a href="testimonial.html">Testimonials</a></li>
-            <li><a href="resource.html">Resources</a></li>
             <li><a href="legal.html">GDPR</a></li>
           </ul>
         </li>
       </ul>
       <div class="nav-actions">
-        <a class="nav-phone" href="tel:+441158550591" aria-label="Call Studio House Project on 0115 855 0591"><span aria-hidden="true">☎</span><span class="nav-phone-text">0115 855 0591</span></a>
-        <a class="nav-donate" href="donate.html">Donate</a>
+        <a class="nav-phone" href="tel:+441158550591" aria-label="Call Studio House Project on 0115 855 0591">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7.1 2.8 4.4 4.1c-1 .5-1.5 1.6-1.2 2.7 1.7 6.6 7 11.9 13.6 13.6 1.1.3 2.2-.2 2.7-1.2l1.3-2.7c.4-.8.1-1.8-.7-2.3l-3.3-2c-.7-.4-1.6-.3-2.2.3l-1.4 1.4a15.2 15.2 0 0 1-4.8-4.8l1.4-1.4c.6-.6.7-1.5.3-2.2l-2-3.3c-.5-.8-1.5-1.1-2.3-.7Z" fill="currentColor"/>
+          </svg>
+          <span class="nav-phone-text">0115 855 0591</span>
+        </a>
+        <a class="nav-donate" href="donate.html" aria-label="Donate to Studio House Project">
+          <img src="img/donate2.png" alt="Donate" width="200" height="69">
+        </a>
       </div>
     </nav>
   </header>
@@ -109,45 +107,35 @@
           <img class="hero-wordmark" src="img/project-name-hero.png" alt="Studio House Project" width="271" height="200">
         </div>
         <div class="hero-copy">
-          <p class="eyebrow">Residential recovery community in Nottingham</p>
-          <h1 id="page-title">Drug and alcohol rehabilitation in Nottingham</h1>
-          <p class="hero-lead">A fully supported community for adult men and women who want to build lasting recovery from drug and alcohol addiction.</p>
-          <p class="hero-funding">There are no fees for residents receiving eligible benefits. Residents who are not receiving benefits may be charged fees.</p>
-          <div class="hero-actions">
-            <a class="primary-action" href="referral.html">Apply to Studio House Project</a>
-            <a class="secondary-action" href="tel:+441158550591">Call 0115 855 0591</a>
-          </div>
+          <p class="hero-eyebrow">Supported recovery · shared responsibility · real change</p>
+          <h1 id="page-title">
+            <span class="hero-title-main">Residential Drug and Alcohol Rehabilitation</span>
+            <span class="hero-title-accent">Nottingham</span>
+          </h1>
+          <p class="hero-lead">Studio House Project is a fully supported residential recovery community for adult men and women who want to build lasting recovery from drug and alcohol addiction.</p>
+          <!-- FEES: There are no fees for residents receiving eligible benefits. Residents who are not receiving benefits may be charged fees. -->
         </div>
       </div>
     </section>
 
-    <section class="life-intro section" aria-labelledby="life-heading">
-      <div class="section-heading">
-        <p class="eyebrow">Recovery is possible</p>
-        <h2 id="life-heading">Building a life worth living</h2>
-        <p>Recovery here is about more than abstinence. It is about connection, responsibility, confidence, new experiences and hope.</p>
-      </div>
-      <figure class="life-collage wow fadeInUp">
-        <picture>
-          <source srcset="img/shp-life-collage.webp" type="image/webp">
-          <img src="img/shp-life-collage.png" alt="Studio House Project residents and staff taking part in canal trips, boxing, walking, woodland skills, music and community activities" width="2000" height="1125" fetchpriority="high">
-        </picture>
-        <figcaption>Community, activity and connection are at the heart of life at Studio House Project.</figcaption>
-      </figure>
-    </section>
+    <figure class="mobile-building-parallax" role="img" aria-label="Studio House Project and Gateway Trust buildings in Nottingham"></figure>
 
-    <section class="faq-section parallax1" aria-labelledby="faq-heading">
+    <section class="faq-section" aria-labelledby="faq-heading">
       <div class="parallax-overlay">
-        <div class="section-heading section-heading-light">
-          <p class="eyebrow">Before you apply</p>
-          <h2 id="faq-heading">Common questions about Studio House Project</h2>
+        <div class="section-heading">
+          <h2 id="faq-heading">Some common questions</h2>
         </div>
+        <!-- THE BIG SOOTHE: sliding question-and-answer section -->
         <div class="faq-grid">
+          <article class="faq-item wow fadeInLeftBig">
+            <h3><button class="button" onclick="myFunction8()">How much does it cost?</button></h3>
+            <div id="myDIV8"><p>There are no fees for residents receiving eligible benefits. Residents who are not receiving benefits may be charged fees.</p></div>
+          </article>
           <article class="faq-item wow fadeInLeftBig">
             <h3><button class="button" onclick="myFunction()">Do you provide detox?</button></h3>
             <div id="myDIV"><p>No. We are not a detox facility, and people who need a detox must complete it before admission. Your local drug service or GP may be able to support you with this.</p></div>
           </article>
-          <article class="faq-item wow fadeInRightBig">
+          <article class="faq-item wow fadeInLeftBig">
             <h3><button class="button" onclick="myFunction1()">What programme of recovery do you use?</button></h3>
             <div id="myDIV1"><p>Studio House Project is a community where we live together and support one another. The programme consists of groups and activities and is holistic, founded in honesty and connection. Activities are facilitated by experienced staff who have lived experience of addiction and recovery.</p></div>
           </article>
@@ -155,7 +143,7 @@
             <h3><button class="button" onclick="myFunction2()">How long is the programme?</button></h3>
             <div id="myDIV2"><p>The programme typically lasts between nine months and one year.</p></div>
           </article>
-          <article class="faq-item wow fadeInRightBig">
+          <article class="faq-item wow fadeInLeftBig">
             <h3><button class="button" onclick="myFunction3()">Are you a religious rehab?</button></h3>
             <div id="myDIV3"><p>No. We welcome residents of all faiths and none. We practise values such as kindness, compassion, acceptance and honesty in everything we do.</p></div>
           </article>
@@ -163,7 +151,7 @@
             <h3><button class="button" onclick="myFunction4()">What should I bring?</button></h3>
             <div id="myDIV4"><p>Please bring your clothes, prescribed medication, identification, mobile phone and any bank cards. We provide food, basic toiletries, an alarm and writing materials.</p></div>
           </article>
-          <article class="faq-item wow fadeInRightBig">
+          <article class="faq-item wow fadeInLeftBig">
             <h3><button class="button" onclick="myFunction5()">Can you support additional mental or physical health needs?</button></h3>
             <div id="myDIV5"><p>We are a small facility whose staff specialise in recovery from addiction. If you have additional personal or medical care needs beyond what we can safely provide, we may signpost you to a more suitable service. We will discuss this openly during your assessment.</p></div>
           </article>
@@ -171,66 +159,56 @@
             <h3><button class="button" onclick="myFunction6()">Are the rooms shared?</button></h3>
             <div id="myDIV6"><p>You will have your own room during your stay. Every room also has its own toilet.</p></div>
           </article>
-          <article class="faq-item wow fadeInRightBig">
-            <h3><button class="button" onclick="myFunction7()">Does my room have a television?</button></h3>
-            <div id="myDIV7"><p>Yes. Every room has its own television.</p></div>
-          </article>
         </div>
       </div>
     </section>
 
+    <a class="mobile-life-link" href="life.html" aria-label="Explore life at Studio House Project">
+      <img src="img/but.jpg" alt="Life at Studio House Project" width="1200" height="600">
+    </a>
+
     <section class="section content-section" aria-labelledby="about-heading">
-      <div class="content-grid">
-        <div>
-          <p class="eyebrow">About the programme</p>
-          <h2 id="about-heading">Rediscovering who you are</h2>
-          <p>At Studio House Project, people learn to rediscover who they are and reconnect with themselves and others in a peer-led environment. This happens through a comprehensive, holistic and varied daily programme lasting approximately one year.</p>
-          <p>We strongly believe that <strong>recovery is possible for everybody</strong>. Residents take part in structured groups, physical activities, personal development and projects that give back to local communities. They learn to cook, clean, live harmoniously with others, become accountable and take personal responsibility.</p>
-        </div>
-        <aside class="highlight-card" aria-label="Key message">
-          <p>Recovery is not simply about leaving addiction behind.</p>
-          <strong>It is about building connection, purpose and a future.</strong>
-        </aside>
+      <div class="content-block home-wide-copy">
+        <p class="eyebrow">About the programme</p>
+        <h2 id="about-heading">Rediscovering who you are</h2>
+        <p>At Studio House Project, people learn to rediscover who they are and reconnect with themselves and others in a peer-led environment. This happens through a comprehensive, holistic and varied daily programme lasting approximately one year.</p>
+        <p>We strongly believe that <strong>recovery is possible for everybody</strong>. Residents take part in structured groups, physical activities, personal development and projects that give back to local communities. They learn to cook, clean, live harmoniously with others, become accountable and take personal responsibility.</p>
       </div>
-      <div class="content-block">
+      <div class="content-block home-wide-copy">
         <h2>Group work and peer support</h2>
         <p>Our Peer to Peer group gives residents a safe platform to challenge behaviour that could compromise somebody’s recovery. Each observation aims to increase awareness of attitudes or behaviours that may need to change.</p>
         <p>The group also allows peers to explain how another person’s behaviour affected them. Together, residents learn to question old beliefs, resolve conflict, rediscover feelings and change their relationship with an often traumatic past. Gradually, people become better versions of themselves.</p>
       </div>
     </section>
 
-    <section class="parallax2 parallax-break" aria-labelledby="journey-image-heading">
-      <div class="parallax-caption">
-        <p class="eyebrow">Growth, trust and responsibility</p>
-        <h2 id="journey-image-heading">The Studio journey</h2>
+    <section class="collage-parallax" aria-label="Life at Studio House Project"></section>
+
+    <div class="inline-apply-wrap inline-apply-after-collage">
+      <a class="inline-apply-button" href="referral.html" aria-label="Apply to Studio House Project">
+        <span class="inline-apply-emblem"><img src="img/logo_small.png" alt="" width="48" height="60"></span>
+        <span class="inline-apply-label">Apply</span>
+        <span class="inline-apply-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <section class="section content-section journey-section" aria-labelledby="journey-heading">
+      <div class="content-block home-wide-copy">
+        <p class="eyebrow">A measurable journey</p>
+        <h2 id="journey-heading">Progress built one step at a time</h2>
+        <p>A resident’s journey with us is measurable. Individual growth and development are marked by reflective written work appraised by fellow peers. As the journey progresses, residents have opportunities for greater freedom and responsibility in the wider community and can spend time away from the project with friends and family.</p>
+        <p>Activities are facilitated by staff who are in recovery themselves—living proof that people can turn their lives around and achieve remarkable things by practising a life founded on core values. For many residents, this will be the first time they have achieved any sustained period of abstinence.</p>
       </div>
-    </section>
-    <section class="section content-section" aria-labelledby="journey-heading">
-      <div class="content-grid content-grid-reverse">
-        <div>
-          <p class="eyebrow">A measurable journey</p>
-          <h2 id="journey-heading">Progress built one step at a time</h2>
-          <p>A resident’s journey with us is measurable. Individual growth and development are marked by reflective written work appraised by fellow peers. As the journey progresses, residents have opportunities for greater freedom and responsibility in the wider community and can spend time away from the project with friends and family.</p>
-          <p>Activities are facilitated by staff who are in recovery themselves—living proof that people can turn their lives around and achieve remarkable things by practising a life founded on core values. For many residents, this will be the first time they have achieved any sustained period of abstinence.</p>
-        </div>
-        <img class="content-image" src="img/loved2.png" alt="A message about feeling loved and supported during recovery" width="1371" height="1822" loading="lazy">
-      </div>
+      <img class="content-image journey-image" src="img/loved2.png" alt="A message about feeling loved and supported during recovery" width="1371" height="1822" loading="lazy">
     </section>
 
-    <section class="parallax3 parallax-break" aria-labelledby="restart-heading">
-      <div class="parallax-caption">
-        <p class="eyebrow">A new chapter</p>
-        <h2 id="restart-heading">Reset. Restart. Rebuild.</h2>
-      </div>
-    </section>
     <section class="section content-section" aria-labelledby="wellbeing-heading">
-      <div class="content-block">
+      <div class="content-block home-wide-copy">
         <p class="eyebrow">Whole-person recovery</p>
         <h2 id="wellbeing-heading">Addiction and mental health</h2>
         <p>We recognise that addiction and mental health difficulties often go hand in hand. We will help you access appropriate medical services in the community so that your recovery journey has the best possible start.</p>
         <p>For residents receiving eligible benefits, the stay is funded through benefit claims including ESA, Universal Credit, PIP and Housing Benefit. Residents also take an active role in fundraising, and the project receives support from funding bodies and donations.</p>
       </div>
-      <div class="content-block">
+      <div class="content-block home-wide-copy">
         <h2>Counselling</h2>
         <p>Individual counselling is available through our team of volunteer counsellors. It is voluntary and there is no pressure to take part. The work depends on the individual: it might explore past trauma or unresolved grief, relationships with other people, or triggers for different moods.</p>
         <p>The aim is always to increase self-knowledge and self-acceptance. Most residents who have taken part in counselling regard it as helpful.</p>
@@ -256,27 +234,32 @@
       </div>
     </section>
 
-    <section class="contact-cta" aria-labelledby="contact-heading">
-      <div>
-        <p class="eyebrow">Take the first step</p>
-        <h2 id="contact-heading">Reach out today to begin your journey</h2>
-        <p>You do not need to have everything figured out before you contact us.</p>
-      </div>
-      <div class="contact-actions">
-        <a class="primary-action" href="referral.html">Apply now</a>
-        <a class="secondary-action" href="contact.html">Contact us</a>
-        <a class="text-link" href="tel:+441158550591">Call 0115 855 0591</a>
-      </div>
-    </section>
   </main>
 
-  <aside class="social-links" aria-label="Social media">
-    <a href="https://www.facebook.com/StudioHouseProject23/" target="_blank" rel="noopener noreferrer" aria-label="Studio House Project on Facebook">f</a>
-    <a href="https://www.instagram.com/studiohouseproject/" target="_blank" rel="noopener noreferrer" aria-label="Studio House Project on Instagram">◎</a>
-  </aside>
+  <a class="floating-donate-cta" href="donate.html" aria-label="Donate to Studio House Project" aria-hidden="true" tabindex="-1">
+    <img src="img/logo_small.png" alt="" width="44" height="55">
+    <span class="floating-donate-divider" aria-hidden="true"></span>
+    <span class="floating-donate-label">Donate</span>
+    <span class="floating-donate-heart" aria-hidden="true">♥</span>
+  </a>
+
   <footer class="footer">
     <div class="footer-inner">
       <img src="img/logo_small.png" alt="" width="60" height="75" loading="lazy">
+      <nav class="social-links social-links-home" aria-label="Studio House Project social media">
+        <a class="social-medallion social-facebook" href="https://www.facebook.com/StudioHouseProject23/" target="_blank" rel="noopener noreferrer" aria-label="Studio House Project on Facebook">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M14.2 8.2V6.5c0-.8.6-1 1.1-1h2.8V1.2L14.3 1C10.5 1 9 3.3 9 6v2.2H6.5V13H9v10h5.2V13h3.5l.6-4.8h-4.1Z" fill="currentColor"/>
+          </svg>
+        </a>
+        <a class="social-medallion social-instagram" href="https://www.instagram.com/studiohouseproject/" target="_blank" rel="noopener noreferrer" aria-label="Studio House Project on Instagram">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+            <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="2"/>
+            <circle cx="17.7" cy="6.5" r="1.15" fill="currentColor"/>
+          </svg>
+        </a>
+      </nav>
       <div>
         <p><strong>&copy; 2026 Studio House Project</strong></p>
         <p>Supported by <a href="https://www.gatewaytrust.org.uk/">Gate Way Trust</a>. Registered Charity Number 1208039.</p>
@@ -289,6 +272,6 @@
     </div>
   </footer>
   <a href="#main-content" id="scrollup" aria-label="Back to the top">↑</a>
-  <script src="js/script.js"></script>
+  <script src="js/script.js?v=20261207-8"></script>
 </body>
 </html>

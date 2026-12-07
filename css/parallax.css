@@ -2,8 +2,10 @@
 .parallax1{min-height:760px;background-image:linear-gradient(rgba(4,28,43,.76),rgba(4,28,43,.82)),url("../img/cosmic.jpg")}
 .parallax2{min-height:520px;background-image:linear-gradient(rgba(3,27,39,.34),rgba(3,27,39,.62)),url("../img/thailand.jpg")}
 .parallax3{min-height:470px;background-image:linear-gradient(rgba(3,27,39,.35),rgba(3,27,39,.64)),url("../img/brick.jpg")}
+.collage-parallax{position:relative;width:100%;min-height:clamp(276px,33.6vw,456px);background-image:linear-gradient(rgba(3,27,39,.12),rgba(3,27,39,.2)),url("../img/shp-life-collage.png");background-position:center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed}
 .parallax-break{display:grid;padding:40px 20px;place-items:center}
 .parallax-caption{width:min(100%,800px);padding:clamp(28px,5vw,55px);border:1px solid rgba(255,255,255,.5);border-radius:24px;background:rgba(3,27,39,.58);color:#fff;text-align:center}
 .parallax-caption h2,.parallax-caption .eyebrow{color:#fff}.parallax-caption h2{margin-bottom:0}
-@media(max-width:1024px),(hover:none){.parallax1,.parallax2,.parallax3{background-attachment:scroll}.parallax1{min-height:auto}.parallax2,.parallax3{min-height:360px}}
-@media(prefers-reduced-motion:reduce){.parallax1,.parallax2,.parallax3{background-attachment:scroll}}
+@media(max-width:1024px),(hover:none){.parallax1,.parallax2,.parallax3,.collage-parallax{background-attachment:scroll}.parallax1{min-height:auto}.parallax2,.parallax3{min-height:360px}.collage-parallax{min-height:33.6vw}}
+@media(max-width:860px){.collage-parallax{width:calc(100% - 32px);min-height:50vw;margin-inline:auto;border-radius:22px}}
+@media(prefers-reduced-motion:reduce){.parallax1,.parallax2,.parallax3,.collage-parallax{background-attachment:scroll}}

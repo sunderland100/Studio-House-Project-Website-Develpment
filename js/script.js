@@ -88,9 +88,21 @@ document.addEventListener("DOMContentLoaded", () => {
   animated.forEach((element) => observer.observe(element));
 
   const scrollUp = document.getElementById("scrollup");
-  const updateScrollButton = () => scrollUp.classList.toggle("is-visible", window.scrollY > 100);
-  window.addEventListener("scroll", updateScrollButton, { passive: true });
-  updateScrollButton();
+  const donateCta = document.querySelector(".floating-donate-cta");
+  const donateCtaScrollTrigger = 3400;
+  const updateFloatingActions = () => {
+    scrollUp.classList.toggle("is-visible", window.scrollY > 100);
+    const scrollPosition = window.scrollY || document.documentElement.scrollTop;
+    const showDonate = window.matchMedia("(max-width: 860px)").matches && scrollPosition > donateCtaScrollTrigger;
+    if (donateCta) {
+      donateCta.classList.toggle("is-visible", showDonate);
+      donateCta.setAttribute("aria-hidden", String(!showDonate));
+      donateCta.tabIndex = showDonate ? 0 : -1;
+    }
+  };
+  window.addEventListener("scroll", updateFloatingActions, { passive: true });
+  window.addEventListener("resize", updateFloatingActions);
+  updateFloatingActions();
   scrollUp.addEventListener("click", (event) => {
     event.preventDefault();
     window.scrollTo({ top: 0, behavior: "smooth" });

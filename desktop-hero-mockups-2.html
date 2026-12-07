@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Six More Desktop Hero Options | Studio House Project</title>
+  <link rel="icon" href="img/studio.ico" sizes="any">
+  <link rel="stylesheet" href="css/style.css?v=20261204-2">
+  <link rel="stylesheet" href="css/menu.css?v=20261204-2">
+  <style>
+    :root{--ink:#092a43;--teal:#0b6d80;--teal-dark:#075267;--sky:#dceff3;--cream:#f7f3e9;--white:#fff}
+    *{box-sizing:border-box}
+    body.hero-lab{min-width:980px;margin:0;background:#eef3f4;color:#17252b}
+    .hero-lab .site-header{z-index:200}
+    .mock-selector{position:fixed;z-index:180;top:104px;left:50%;display:flex;width:min(1080px,calc(100% - 48px));padding:8px;border:1px solid rgba(9,42,67,.12);border-radius:18px;background:rgba(255,255,255,.97);box-shadow:0 12px 32px rgba(5,31,45,.14);gap:7px;transform:translateX(-50%)}
+    .mock-selector label{display:flex;min-height:44px;flex:1;padding:8px 10px;border-radius:12px;align-items:center;justify-content:center;color:#29414a;cursor:pointer;font-size:.75rem;font-weight:800;line-height:1.15;text-align:center;transition:.2s ease}
+    .mock-selector label:hover{background:#edf7fa;color:var(--ink)}
+    .mock-radio{position:fixed;opacity:0;pointer-events:none}
+    #hero-f:checked~.mock-selector label[for=hero-f],#hero-g:checked~.mock-selector label[for=hero-g],#hero-h:checked~.mock-selector label[for=hero-h],#hero-i:checked~.mock-selector label[for=hero-i],#hero-j:checked~.mock-selector label[for=hero-j],#hero-k:checked~.mock-selector label[for=hero-k]{background:var(--teal-dark);color:#fff;box-shadow:0 6px 16px rgba(11,95,118,.24)}
+    .hero-lab main{padding-top:164px}
+    .mock-stage{position:relative;display:none;min-height:calc(100vh - 164px);overflow:hidden}
+    #hero-f:checked~main .option-f,#hero-g:checked~main .option-g,#hero-h:checked~main .option-h,#hero-i:checked~main .option-i,#hero-j:checked~main .option-j,#hero-k:checked~main .option-k{display:grid}
+    .option-badge{position:absolute;z-index:8;right:26px;bottom:24px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.9);color:var(--teal-dark);font-size:.72rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase;box-shadow:0 8px 24px rgba(5,31,45,.12)}
+    .hero-title{max-width:900px;margin:0;color:var(--teal);font-size:clamp(2.6rem,4vw,4.8rem);font-weight:850;letter-spacing:-.04em;line-height:1.02}
+    .hero-title .place{display:block;color:var(--ink)}
+    .eyebrow{display:block;margin-bottom:18px;color:var(--teal-dark);font-size:.82rem;font-weight:850;letter-spacing:.18em;text-transform:uppercase}
+    .intro{max-width:720px;margin:26px 0 0;color:#30474f;font-size:clamp(1.08rem,1.45vw,1.34rem);line-height:1.55}
+    .hero-actions{display:flex;margin-top:30px;gap:12px}
+    .hero-button{display:inline-flex;min-height:52px;padding:12px 24px;border:2px solid var(--teal-dark);border-radius:999px;align-items:center;justify-content:center;background:var(--teal-dark);color:#fff;font-size:.92rem;font-weight:800;text-decoration:none}
+    .hero-button.alt{background:transparent;color:var(--teal-dark)}
+    .brand-card{display:grid;place-items:center}
+    .brand-card .mark{width:112px}
+    .brand-card .wordmark{width:168px;margin-top:16px}
+
+    /* F: evolved Option E — calm card and a low photographic horizon */
+    .option-f{padding:68px 5.5vw 0;background:linear-gradient(125deg,#fff 0%,#fff 58%,#e6f3f5 100%);grid-template-rows:auto 210px}
+    .option-f .hero-wrap{z-index:2;display:grid;width:min(100%,1260px);margin:0 auto 48px;grid-template-columns:240px minmax(0,1fr);gap:clamp(50px,7vw,100px);align-items:center}
+    .option-f .brand-card{padding:36px 24px;border:1px solid #c9dde2;border-radius:34px;background:linear-gradient(145deg,#edf7fa,#fff);box-shadow:0 18px 45px rgba(6,34,48,.11)}
+    .option-f .horizon{position:relative;overflow:hidden}
+    .option-f .horizon::after{position:absolute;inset:0;background:linear-gradient(180deg,#fff 0%,transparent 34%),linear-gradient(90deg,rgba(9,42,67,.16),rgba(11,95,118,.02));content:""}
+    .option-f .horizon img{width:100%;height:100%;object-fit:cover;object-position:center 46%}
+
+    /* G: editorial title block and narrow scenic ribbon */
+    .option-g{padding:74px 7vw 0;background:#fbfaf6;grid-template-columns:minmax(0,1fr) 330px;grid-template-rows:1fr 155px}
+    .option-g::before{position:absolute;top:-260px;right:-170px;width:650px;height:650px;border:1px solid rgba(11,109,128,.15);border-radius:50%;content:""}
+    .option-g .copy{z-index:2;max-width:940px;align-self:center}
+    .option-g .hero-title{font-size:clamp(2.8rem,4.25vw,5rem)}
+    .option-g .side-brand{z-index:2;display:flex;padding:35px;align-items:center;justify-content:center;flex-direction:column}
+    .option-g .side-brand .mark{width:135px}
+    .option-g .side-brand .wordmark{width:185px;margin-top:18px}
+    .option-g .ribbon{position:relative;grid-column:1/-1;overflow:hidden;border-radius:34px 34px 0 0}
+    .option-g .ribbon img{width:100%;height:100%;object-fit:cover;object-position:center 49%;filter:saturate(.75) contrast(.9)}
+    .option-g .ribbon::after{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,82,103,.55),rgba(255,255,255,.12));content:""}
+
+    /* H: pure graphic, no photography */
+    .option-h{place-items:center;padding:74px 8vw;background:radial-gradient(circle at 82% 18%,rgba(98,185,207,.25),transparent 27%),radial-gradient(circle at 11% 84%,rgba(11,109,128,.11),transparent 28%),linear-gradient(140deg,#fff,#f4f7f5 58%,#eaf5f7)}
+    .option-h::before,.option-h::after{position:absolute;border:1px solid rgba(11,109,128,.16);border-radius:50%;content:""}
+    .option-h::before{top:13%;left:-180px;width:520px;height:520px}
+    .option-h::after{right:-250px;bottom:-340px;width:760px;height:760px}
+    .option-h .panel{z-index:2;display:grid;width:min(1180px,100%);padding:clamp(48px,6vw,80px);border:1px solid rgba(11,109,128,.22);border-radius:46px;background:rgba(255,255,255,.78);box-shadow:0 28px 80px rgba(7,50,65,.11);grid-template-columns:220px minmax(0,1fr);gap:clamp(45px,6vw,90px);align-items:center;backdrop-filter:blur(12px)}
+    .option-h .brand-card{border-right:1px solid rgba(11,109,128,.22);padding-right:34px}
+
+    /* I: centred, spacious and quietly optimistic */
+    .option-i{min-height:520px;place-items:center;padding:24px 8vw;background:linear-gradient(180deg,#d9edf4 0%,#f7f3e9 43%,#fff 100%);text-align:center}
+    .option-i::before{position:absolute;top:0;left:0;width:100%;height:240px;background:linear-gradient(180deg,rgba(61,145,189,.32),transparent);content:""}
+    .option-i .centre{z-index:2;max-width:1040px}
+    .option-i .compact-brand{display:flex;margin-bottom:34px;gap:24px;align-items:center;justify-content:center}
+    .option-i .compact-brand .mark{width:105px}
+    .option-i .compact-brand .wordmark{width:175px}
+    .option-i .hero-title{margin-inline:auto;font-size:clamp(2.7rem,4.1vw,4.85rem)}
+    .option-i .intro{margin-inline:auto}
+    .option-i .hero-actions{justify-content:center}
+
+    /* J: strong editorial rail */
+    .option-j{background:#fff;grid-template-columns:310px minmax(0,1fr)}
+    .option-j .rail{position:relative;z-index:2;display:flex;padding:60px 44px;align-items:center;justify-content:center;flex-direction:column;background:linear-gradient(165deg,#073d52,#0b6d80);color:#fff}
+    .option-j .rail::after{position:absolute;right:-84px;bottom:80px;width:168px;height:168px;border:24px solid rgba(255,255,255,.1);border-radius:50%;content:""}
+    .option-j .rail .mark{width:145px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.2))}
+    .option-j .rail .wordmark{width:190px;margin-top:24px;filter:brightness(0) invert(1)}
+    .option-j .copy{z-index:2;display:flex;padding:70px 8vw;justify-content:center;flex-direction:column;background:linear-gradient(135deg,#fff 0%,#fff 62%,#e8f4f6 100%)}
+    .option-j .hero-title{font-size:clamp(2.75rem,4.15vw,4.9rem)}
+
+    /* K: deep teal foundation with a light title plane */
+    .option-k{background:var(--ink);grid-template-columns:minmax(360px,.72fr) minmax(0,1.28fr)}
+    .option-k .identity{position:relative;z-index:2;display:flex;padding:70px 5vw;align-items:center;justify-content:center;flex-direction:column;background:linear-gradient(150deg,#092a43,#075267)}
+    .option-k .identity::before{position:absolute;width:380px;height:380px;border:1px solid rgba(255,255,255,.14);border-radius:50%;content:""}
+    .option-k .identity .mark{z-index:1;width:155px;filter:drop-shadow(0 18px 28px rgba(0,0,0,.28))}
+    .option-k .identity .wordmark{z-index:1;width:205px;margin-top:24px;filter:brightness(0) invert(1)}
+    .option-k .copy{position:relative;z-index:2;display:flex;padding:72px 7vw;justify-content:center;flex-direction:column;background:linear-gradient(145deg,#f8f6ef,#fff 62%,#ddecf0)}
+    .option-k .copy::after{position:absolute;right:0;bottom:0;left:0;height:86px;background:linear-gradient(90deg,rgba(11,109,128,.18),rgba(255,255,255,0));content:""}
+    .option-k .hero-title{font-size:clamp(2.65rem,3.9vw,4.65rem)}
+    @media(max-width:1120px){.mock-selector{top:100px}.mock-selector label{padding-inline:6px;font-size:.69rem}.option-f .hero-wrap{grid-template-columns:205px 1fr}.option-g{grid-template-columns:1fr 255px}.option-j{grid-template-columns:255px 1fr}.option-k{grid-template-columns:320px 1fr}}
+  </style>
+</head>
+<body class="hero-lab">
+  <header class="site-header">
+    <nav id="menu" class="site-nav" aria-label="Main navigation">
+      <a class="brand" href="#"><img src="img/logo_small.png" alt="" width="100" height="125"><span>Studio House Project</span></a>
+      <ul class="main-menu">
+        <li><a href="#" aria-current="page">Home</a></li><li><a href="#">Studio Life</a></li><li><a href="#">Gateway Trust</a></li><li><a href="#">Apply to Studio House Project</a></li><li><a href="#">Contact</a></li>
+        <li><button class="dropdown-arrow" type="button">Other</button><ul class="sub-menus"><li><a href="#">Testimonials</a></li><li><a href="#">GDPR</a></li></ul></li>
+      </ul>
+      <div class="nav-actions"><a class="nav-phone" href="#" aria-label="Call Studio House Project on 0115 855 0591"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.1 2.8c.5-.2 1.1 0 1.4.5l1.7 3.9c.2.5.1 1-.3 1.4l-1.6 1.6a14.4 14.4 0 0 0 5.5 5.5l1.6-1.6c.4-.4.9-.5 1.4-.3l3.9 1.7c.5.2.8.8.5 1.4l-1.2 3c-.2.5-.7.8-1.2.8C9.7 20.7 3.3 14.3 3.3 6.2c0-.5.3-1 .8-1.2l3-1.2Z" fill="currentColor"/></svg><span class="nav-phone-text">0115 855 0591</span></a><a class="nav-donate" href="#">Donate</a></div>
+    </nav>
+  </header>
+
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-f">
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-g">
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-h">
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-i" checked>
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-j">
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-k">
+  <div class="mock-selector" aria-label="Choose a hero mock-up">
+    <label for="hero-f">F · Evolved horizon</label><label for="hero-g">G · Editorial ribbon</label><label for="hero-h">H · Pure graphic</label><label for="hero-i">I · Quiet optimism</label><label for="hero-j">J · Teal rail</label><label for="hero-k">K · Deep split</label>
+  </div>
+
+  <main>
+    <section class="mock-stage option-f">
+      <div class="hero-wrap"><div class="brand-card"><img class="mark" src="img/logo.png" alt=""><img class="wordmark" src="img/project-name-hero.png" alt="Studio House Project"></div><div class="copy"><span class="eyebrow">A fully supported residential community</span><h1 class="hero-title">Drug and alcohol rehabilitation <span class="place">in Nottingham</span></h1><p class="intro">Studio House Project helps adult men and women build lasting recovery through structure, honesty, connection and shared responsibility.</p><div class="hero-actions"><a class="hero-button" href="#">Apply to Studio House Project</a><a class="hero-button alt" href="#">Explore Studio Life</a></div></div></div>
+      <div class="horizon"><img src="img/hands.png" alt=""></div><span class="option-badge">Option F</span>
+    </section>
+
+    <section class="mock-stage option-g">
+      <div class="copy"><span class="eyebrow">Studio House Project · Nottingham</span><h1 class="hero-title">Residential drug and alcohol rehabilitation</h1><p class="intro">A supportive recovery community where people can rebuild their lives with others who understand the journey.</p><div class="hero-actions"><a class="hero-button" href="#">Apply to Studio House Project</a><a class="hero-button alt" href="#">How Studio works</a></div></div>
+      <div class="side-brand"><img class="mark" src="img/logo.png" alt=""><img class="wordmark" src="img/project-name-hero.png" alt="Studio House Project"></div><div class="ribbon"><img src="img/hands.png" alt=""></div><span class="option-badge">Option G</span>
+    </section>
+
+    <section class="mock-stage option-h">
+      <div class="panel"><div class="brand-card"><img class="mark" src="img/logo.png" alt=""><img class="wordmark" src="img/project-name-hero.png" alt="Studio House Project"></div><div class="copy"><span class="eyebrow">Residential recovery community</span><h1 class="hero-title">Drug and alcohol rehab <span class="place">in Nottingham</span></h1><p class="intro">A free, fully supported community for adult men and women ready to build lasting recovery and a life beyond addiction.</p><div class="hero-actions"><a class="hero-button" href="#">Apply to Studio House Project</a><a class="hero-button alt" href="#">Discover Studio Life</a></div></div></div><span class="option-badge">Option H</span>
+    </section>
+
+    <section class="mock-stage option-i">
+      <div class="centre"><div class="compact-brand"><img class="mark" src="img/logo.png" alt=""><img class="wordmark" src="img/project-name-hero.png" alt="Studio House Project"></div><span class="eyebrow">Supported recovery · shared responsibility · real change</span><h1 class="hero-title">Residential drug and alcohol rehabilitation <span class="place">in Nottingham</span></h1></div><span class="option-badge">Option I</span>
+    </section>
+
+    <section class="mock-stage option-j">
+      <div class="rail"><img class="mark" src="img/logo.png" alt=""><img class="wordmark" src="img/project-name-hero.png" alt="Studio House Project"></div><div class="copy"><span class="eyebrow">A recovery community in Nottingham</span><h1 class="hero-title">Drug and alcohol rehabilitation, lived together</h1><p class="intro">Studio House Project provides the structure, support and honest community people need to make recovery part of everyday life.</p><div class="hero-actions"><a class="hero-button" href="#">Apply to Studio House Project</a><a class="hero-button alt" href="#">Life at Studio House</a></div></div><span class="option-badge">Option J</span>
+    </section>
+
+    <section class="mock-stage option-k">
+      <div class="identity"><img class="mark" src="img/logo.png" alt=""><img class="wordmark" src="img/project-name-hero.png" alt="Studio House Project"></div><div class="copy"><span class="eyebrow">Fully supported residential recovery</span><h1 class="hero-title">Drug and alcohol rehabilitation <span class="place">in Nottingham</span></h1><p class="intro">A community for adult men and women who want to build lasting recovery through connection, responsibility and change.</p><div class="hero-actions"><a class="hero-button" href="#">Apply to Studio House Project</a><a class="hero-button alt" href="#">Find out more</a></div></div><span class="option-badge">Option K</span>
+    </section>
+  </main>
+</body>
+</html>

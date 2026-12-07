@@ -1,69 +1,57 @@
-SHP DEV — index.html rebuild
-============================
+SHP DEV — complete static website
+=================================
 
-UPLOAD LOCATION
----------------
-Upload everything inside this folder to the website document root (normally
-public_html). Keep the folder names and filenames exactly as supplied.
+HOW TO USE IT
+-------------
+Keep the structure exactly as supplied. Open index.html directly in Safari or
+another browser to work offline. When the site is ready, upload everything
+inside SHP DEV to the website document root (normally public_html).
 
 FILE STRUCTURE
 --------------
 public_html/
-|-- index.html                 Updated homepage
-|-- life.html                  Existing linked page, unchanged
-|-- donate.html                Existing linked page, unchanged
-|-- referral.html              Existing linked page, unchanged
-|-- contact.html               Existing linked page, unchanged
-|-- volunteering.html          Existing linked page, unchanged
-|-- link.html                  Existing linked page, unchanged
-|-- testimonial.html           Existing linked page, unchanged
-|-- resource.html              Existing linked page, unchanged
-|-- legal.html                 Existing linked page, unchanged
+|-- index.html                 Homepage
+|-- life.html                  Studio Life
+|-- donate.html                Donations
+|-- referral.html              Apply / self-referral
+|-- contact.html               Contact details
+|-- volunteering.html          Volunteering
+|-- link.html                  Recovery links
+|-- testimonial.html           Recovery stories
+|-- resource.html              Recovery resources
+|-- legal.html                 Privacy and GDPR
 |-- robots.txt                 Search-engine crawling rules
-|-- sitemap.xml                Homepage sitemap (expand as pages are rebuilt)
+|-- sitemap.xml                Complete HTML sitemap
 |-- css/
-|   |-- style.css              Main page styles
-|   |-- menu.css               Responsive smooth dropdown menu
-|   |-- cards.css              FAQ/show-and-hide card styles
-|   `-- parallax.css           Standalone local-browser parallax styles
+|   |-- style.css              Core design and homepage
+|   |-- menu.css               Responsive dropdown navigation
+|   |-- cards.css              Homepage questions / Big Soothe
+|   |-- pages.css              Shared inner-page design
+|   `-- parallax.css           Local-browser parallax styles
 |-- js/
-|   `-- script.js              Menu, cards, reveal animation and scroll-up logic
-`-- img/
-    |-- studio.ico
-    |-- logo.png
-    |-- logo_small.png
-    |-- project name.png
-    |-- pn_small.png
-    |-- donate2.png
-    |-- donate2_sm.png
-    |-- mobile3.png
-    |-- mobile.jpg
-    |-- loved2.png
-    |-- happy.png
-    |-- but.jpg
-    |-- cosmic.jpg
-    |-- thailand.jpg
-    |-- brick.jpg
-    `-- SHP.png
+|   `-- script.js              Menu, questions, reveals and floating actions
+`-- img/                       All local website images and icon files
 
-NOT REQUIRED FOR THIS PAGE
---------------------------
-- fonts/ directory
-- contact/ directory
+NOT REQUIRED
+------------
+- Bootstrap
 - jQuery
-- Popper as a separate file
+- Popper
+- Font Awesome or a fonts directory
 - wow.js or animate.css
-- stack.js or menu.js
-- the old additional CSS files
+- the old contact/ directory
+- any server process for local design and testing
 
 NOTES
 -----
-- Bootstrap is updated to 5.3.8 and loaded from the official jsDelivr CDN.
-- Opening index.html directly in a browser will load the local CSS, JavaScript,
-  images and parallax backgrounds. An internet connection is needed for the
-  Bootstrap and Font Awesome CDN files.
-- Only index.html has been rebuilt. The linked HTML pages are included unchanged
-  so all menu destinations remain available; they will be modernised one by one.
-- The old contact support directory is deliberately excluded. contact.html will
-  be rebuilt later using the same simple server-side mail approach used for
-  kwrightroofingservices.com.
+- The full website is responsive without Bootstrap.
+- All pages can be opened directly from the hard drive.
+- The floating Donate control exists only on index.html and appears after
+  2000px of scrolling.
+- The telephone action remains in the navigation on every page.
+- The volunteering page uses a working email link instead of the obsolete
+  contact/ form backend.
+- The PayPal donation button loads from PayPal and therefore needs an internet
+  connection. The rest of the page layout works offline.
+- Before replacing the live site, confirm the final canonical domain and ask
+  the organisation to approve the current privacy/GDPR wording.

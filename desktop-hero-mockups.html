@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desktop Hero Options | Studio House Project</title>
+  <link rel="icon" href="img/studio.ico" sizes="any">
+  <link rel="stylesheet" href="css/style.css?v=20261204-2">
+  <link rel="stylesheet" href="css/menu.css?v=20261204-2">
+  <style>
+    body.hero-lab{min-width:980px;background:#eef3f4;color:#17252b}
+    .hero-lab .site-header{z-index:200}
+    .mock-selector{position:fixed;z-index:180;top:104px;left:50%;display:flex;width:min(960px,calc(100% - 48px));padding:8px;border:1px solid rgba(9,42,67,.12);border-radius:18px;background:rgba(255,255,255,.96);box-shadow:0 12px 32px rgba(5,31,45,.14);gap:7px;transform:translateX(-50%)}
+    .mock-selector label{display:flex;min-height:44px;padding:8px 14px;border-radius:12px;align-items:center;justify-content:center;color:#29414a;cursor:pointer;font-size:.78rem;font-weight:800;line-height:1.15;text-align:center;transition:.2s ease}
+    .mock-selector label:hover{background:#edf7fa;color:#092a43}
+    .mock-radio{position:fixed;opacity:0;pointer-events:none}
+    #hero-a:checked~.mock-selector label[for=hero-a],#hero-b:checked~.mock-selector label[for=hero-b],#hero-c:checked~.mock-selector label[for=hero-c],#hero-d:checked~.mock-selector label[for=hero-d],#hero-e:checked~.mock-selector label[for=hero-e]{background:#0b5f76;color:#fff;box-shadow:0 6px 16px rgba(11,95,118,.24)}
+    .hero-lab main{padding-top:164px}
+    .mock-stage{display:none;min-height:calc(100vh - 164px)}
+    #hero-a:checked~main .option-a,#hero-b:checked~main .option-b,#hero-c:checked~main .option-c,#hero-d:checked~main .option-d,#hero-e:checked~main .option-e{display:grid}
+    .option-badge{position:absolute;z-index:5;right:26px;bottom:24px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.88);color:#0b5f76;font-size:.72rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase;box-shadow:0 8px 24px rgba(5,31,45,.12)}
+    .mock-copy h1{max-width:none;margin:0 0 26px;color:#092a43;font-size:clamp(3.4rem,5.5vw,6.25rem);letter-spacing:-.055em;line-height:.96}
+    .mock-copy p{max-width:760px;margin:0;color:#30474f;font-size:clamp(1.12rem,1.6vw,1.38rem);line-height:1.55}
+    .mock-kicker{display:block;margin-bottom:20px;color:#0b5f76;font-size:.82rem;font-weight:850;letter-spacing:.18em;text-transform:uppercase}
+    .mock-actions{display:flex;margin-top:32px;gap:12px}
+    .mock-button{display:inline-flex;min-height:52px;padding:12px 24px;border:2px solid #0b5f76;border-radius:999px;align-items:center;justify-content:center;background:#0b5f76;color:#fff;font-size:.92rem;font-weight:800;text-decoration:none}
+    .mock-button.alt{background:transparent;color:#07465a}
+
+    /* A: refined version of the current desktop hero */
+    .option-a{position:relative;overflow:hidden;padding:84px 5vw 76px;background:linear-gradient(115deg,rgba(247,243,234,.98),rgba(247,243,234,.9) 54%,rgba(220,238,242,.75)),url("img/hands.png") center/cover no-repeat;grid-template-columns:minmax(180px,260px) minmax(0,1fr);gap:clamp(50px,7vw,110px);align-items:center}
+    .option-a::after{position:absolute;right:-180px;bottom:-320px;width:700px;height:700px;border-radius:50%;background:rgba(11,95,118,.07);content:""}
+    .option-a .mock-brand{position:relative;z-index:1;display:flex;align-items:center;flex-direction:column}
+    .option-a .mock-brand .mark{width:145px;filter:drop-shadow(0 18px 22px rgba(8,42,67,.15))}
+    .option-a .mock-brand .wordmark{width:190px;margin-top:18px}
+    .option-a .mock-copy{position:relative;z-index:1;max-width:930px}
+    .option-a .mock-copy h1{font-size:clamp(3.7rem,5.45vw,6.15rem)}
+    .option-a .accent-line{display:block;color:#0b5f76;font-size:.74em;letter-spacing:-.04em}
+
+    /* B: quiet, centred editorial */
+    .option-b{position:relative;place-items:center;overflow:hidden;padding:92px 8vw 84px;background:radial-gradient(circle at 50% 22%,rgba(111,187,208,.22),transparent 31%),linear-gradient(180deg,#fbfaf6 0%,#f6f2e9 65%,#e4f1f4 100%);text-align:center}
+    .option-b::before,.option-b::after{position:absolute;border:1px solid rgba(11,95,118,.12);border-radius:50%;content:""}
+    .option-b::before{top:24%;left:-180px;width:520px;height:520px}
+    .option-b::after{right:-210px;bottom:-260px;width:690px;height:690px}
+    .option-b .mock-copy{position:relative;z-index:1;max-width:1040px}
+    .option-b .editorial-wordmark{width:190px;margin:0 auto 30px}
+    .option-b .mock-copy h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(3.55rem,5.8vw,6.4rem);font-weight:700;letter-spacing:-.04em;line-height:.98}
+    .option-b .mock-copy p{margin-inline:auto}
+    .option-b .mock-actions{justify-content:center}
+
+    /* C: people-first split */
+    .option-c{position:relative;overflow:hidden;background:#f7f3ea;grid-template-columns:minmax(0,1.08fr) minmax(380px,.92fr)}
+    .option-c .mock-copy{display:flex;padding:88px 5vw 80px 7vw;justify-content:center;flex-direction:column}
+    .option-c .split-wordmark{width:175px;margin-bottom:34px}
+    .option-c .mock-copy h1{font-size:clamp(3.35rem,4.6vw,5.35rem)}
+    .option-c .photo-panel{position:relative;overflow:hidden;background:linear-gradient(180deg,#dceef2,#f7f3ea)}
+    .option-c .photo-panel::before{position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#f7f3ea 0%,transparent 22%),linear-gradient(0deg,rgba(9,42,67,.14),transparent 44%);content:""}
+    .option-c .photo-panel img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+    .option-c .photo-caption{position:absolute;z-index:2;right:30px;bottom:30px;left:30px;padding:20px 24px;border:1px solid rgba(255,255,255,.55);border-radius:18px;background:rgba(9,42,67,.78);color:#fff;font-size:1rem;line-height:1.45;backdrop-filter:blur(10px)}
+
+    /* D: immersive collage */
+    .option-d{position:relative;place-items:center;overflow:hidden;padding:72px 7vw;background:#092a43}
+    .option-d::before{position:absolute;inset:0;background:linear-gradient(100deg,rgba(4,26,43,.93) 4%,rgba(7,54,72,.78) 52%,rgba(4,26,43,.54)),url("img/shp-life-collage.webp") center/cover no-repeat;content:"";filter:saturate(.88)}
+    .option-d .glass-copy{position:relative;z-index:1;width:min(100%,1100px);padding:clamp(48px,6vw,84px);border:1px solid rgba(255,255,255,.28);border-radius:38px;background:linear-gradient(135deg,rgba(8,42,67,.88),rgba(11,95,118,.6));box-shadow:0 28px 70px rgba(0,0,0,.32);backdrop-filter:blur(14px)}
+    .option-d .glass-head{display:flex;margin-bottom:30px;gap:26px;align-items:center}
+    .option-d .glass-head img{width:135px;filter:drop-shadow(0 12px 18px rgba(0,0,0,.28))}
+    .option-d .mock-kicker{margin:0;color:#9ceaff}
+    .option-d .mock-copy h1{color:#fff;font-size:clamp(3.5rem,5.1vw,5.9rem)}
+    .option-d .mock-copy p{color:#edf8fa}
+    .option-d .mock-button{border-color:#fff;background:#fff;color:#092a43}
+    .option-d .mock-button.alt{background:transparent;color:#fff}
+
+    /* E: graphic horizon */
+    .option-e{position:relative;overflow:hidden;padding:66px 5.5vw 0;background:#fff;grid-template-rows:auto 245px}
+    .option-e .horizon-copy{position:relative;z-index:2;display:grid;width:min(100%,1240px);margin:0 auto 52px;grid-template-columns:240px minmax(0,1fr);gap:clamp(42px,6vw,90px);align-items:center}
+    .option-e .graphic-lockup{display:grid;padding:36px 25px;border:1px solid #c9dde2;border-radius:34px;background:linear-gradient(145deg,#edf7fa,#fff);box-shadow:0 18px 45px rgba(6,34,48,.11);place-items:center}
+    .option-e .graphic-lockup img:first-child{width:112px}
+    .option-e .graphic-lockup img:last-child{width:165px;margin-top:14px}
+    .option-e .mock-copy h1{font-size:clamp(3.35rem,4.7vw,5.5rem)}
+    .option-e .horizon-image{position:relative;overflow:hidden}
+    .option-e .horizon-image::after{position:absolute;inset:0;background:linear-gradient(180deg,#fff 0%,transparent 28%),linear-gradient(90deg,rgba(9,42,67,.18),rgba(11,95,118,.03));content:""}
+    .option-e .horizon-image img{width:100%;height:100%;object-fit:cover;object-position:center 44%}
+    @media(max-width:1100px){.mock-selector{top:100px}.mock-selector label{padding-inline:9px;font-size:.72rem}.mock-copy h1{font-size:3.5rem}.option-a{grid-template-columns:190px 1fr}.option-c{grid-template-columns:1.1fr .9fr}.option-e .horizon-copy{grid-template-columns:200px 1fr}}
+  </style>
+</head>
+<body class="hero-lab">
+  <header class="site-header">
+    <nav id="menu" class="site-nav" aria-label="Main navigation">
+      <a class="brand" href="#"><img src="img/logo_small.png" alt="" width="100" height="125"><span>Studio House Project</span></a>
+      <ul class="main-menu">
+        <li><a href="#" aria-current="page">Home</a></li><li><a href="#">Studio Life</a></li><li><a href="#">Gateway Trust</a></li><li><a href="#">Apply to Studio House Project</a></li><li><a href="#">Contact</a></li>
+        <li><button class="dropdown-arrow" type="button">Other</button><ul class="sub-menus"><li><a href="#">Testimonials</a></li><li><a href="#">GDPR</a></li></ul></li>
+      </ul>
+      <div class="nav-actions"><a class="nav-phone" href="#" aria-label="Call Studio House Project on 0115 855 0591"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.1 2.8c.5-.2 1.1 0 1.4.5l1.7 3.9c.2.5.1 1-.3 1.4l-1.6 1.6a14.4 14.4 0 0 0 5.5 5.5l1.6-1.6c.4-.4.9-.5 1.4-.3l3.9 1.7c.5.2.8.8.5 1.4l-1.2 3c-.2.5-.7.8-1.2.8C9.7 20.7 3.3 14.3 3.3 6.2c0-.5.3-1 .8-1.2l3-1.2Z" fill="currentColor"/></svg><span class="nav-phone-text">0115 855 0591</span></a><a class="nav-donate" href="#">Donate</a></div>
+    </nav>
+  </header>
+
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-a" checked>
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-b">
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-c">
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-d">
+  <input class="mock-radio" type="radio" name="hero-option" id="hero-e">
+  <div class="mock-selector" aria-label="Choose a hero mock-up">
+    <label for="hero-a">A · Refined current</label><label for="hero-b">B · Quiet editorial</label><label for="hero-c">C · People first</label><label for="hero-d">D · Immersive life</label><label for="hero-e">E · Graphic horizon</label>
+  </div>
+
+  <main>
+    <section class="mock-stage option-a">
+      <div class="mock-brand"><img class="mark" src="img/logo.png" alt=""><img class="wordmark" src="img/project-name-hero.png" alt="Studio House Project"></div>
+      <div class="mock-copy"><span class="mock-kicker">Residential recovery community in Nottingham</span><h1>Drug and alcohol <span class="accent-line">recovery, lived together.</span></h1><p>Studio House Project is a fully supported residential recovery community for adult men and women who want to build lasting recovery from drug and alcohol addiction.</p><div class="mock-actions"><a class="mock-button" href="#">Apply to Studio House Project</a><a class="mock-button alt" href="#">Explore Studio Life</a></div></div>
+      <span class="option-badge">Option A</span>
+    </section>
+
+    <section class="mock-stage option-b">
+      <div class="mock-copy"><img class="editorial-wordmark" src="img/project-name-hero.png" alt="Studio House Project"><span class="mock-kicker">Residential recovery community in Nottingham</span><h1>A place to recover.<br>A life to rebuild.</h1><p>Supported residential recovery for adult men and women, built around honesty, connection, responsibility and lasting change.</p><div class="mock-actions"><a class="mock-button" href="#">Apply to Studio House Project</a><a class="mock-button alt" href="#">Discover how we live</a></div></div>
+      <span class="option-badge">Option B</span>
+    </section>
+
+    <section class="mock-stage option-c">
+      <div class="mock-copy"><img class="split-wordmark" src="img/project-name-hero.png" alt="Studio House Project"><span class="mock-kicker">Recovery happens in community</span><h1>Build a life worth living.</h1><p>A fully supported residential recovery community in Nottingham for people ready to move beyond addiction and build something real.</p><div class="mock-actions"><a class="mock-button" href="#">Apply now</a><a class="mock-button alt" href="#">Life at Studio House</a></div></div>
+      <div class="photo-panel"><img src="img/happy.png" alt="A joyful moment at Studio House Project"><div class="photo-caption">Real recovery. Real connection. A future with purpose.</div></div>
+      <span class="option-badge">Option C</span>
+    </section>
+
+    <section class="mock-stage option-d">
+      <div class="glass-copy mock-copy"><div class="glass-head"><img src="img/logo.png" alt=""><span class="mock-kicker">Life at Studio House Project</span></div><h1>Recovery is more than leaving addiction behind.</h1><p>It is about building connection, purpose and a future — together, one day at a time.</p><div class="mock-actions"><a class="mock-button" href="#">Apply to Studio House Project</a><a class="mock-button alt" href="#">See life at Studio</a></div></div>
+      <span class="option-badge">Option D</span>
+    </section>
+
+    <section class="mock-stage option-e">
+      <div class="horizon-copy"><div class="graphic-lockup"><img src="img/logo.png" alt=""><img src="img/project-name-hero.png" alt="Studio House Project"></div><div class="mock-copy"><span class="mock-kicker">Residential drug and alcohol recovery · Nottingham</span><h1>Connection. Purpose. A future.</h1><p>Studio House Project offers the structure, support and community people need to build lasting recovery and begin living fully again.</p><div class="mock-actions"><a class="mock-button" href="#">Begin your journey</a><a class="mock-button alt" href="#">Learn about Studio House</a></div></div></div>
+      <div class="horizon-image"><img src="img/hands.png" alt=""></div>
+      <span class="option-badge">Option E</span>
+    </section>
+  </main>
+</body>
+</html>
