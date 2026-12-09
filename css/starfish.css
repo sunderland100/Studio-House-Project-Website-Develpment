@@ -1,0 +1,51 @@
+.recovery-copy { --recovery-gap: clamp(65px, 9vw, 120px); }
+.journey-section.recovery-copy { padding-bottom: var(--recovery-gap); }
+.recovery-copy + .recovery-copy {
+  padding-top: 0;
+  row-gap: var(--recovery-gap);
+}
+
+.section[aria-labelledby="wellbeing-heading"] { width: 100%; }
+.section[aria-labelledby="wellbeing-heading"] > :not(.starfish-panel) {
+  width: min(100% - 40px, var(--content));
+  margin-inline: auto;
+}
+@media (max-width: 540px) {
+  .section[aria-labelledby="wellbeing-heading"] > :not(.starfish-panel) {
+    width: min(100% - 28px, var(--content));
+  }
+}
+
+.starfish-panel {
+  --starfish-radius: 22px;
+  width: calc(100% - 32px);
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: var(--starfish-radius);
+}
+.starfish-scroll-art { display: block; width: 100%; height: auto; }
+
+@media (min-width: 861px) {
+  .starfish-panel {
+    --starfish-width: min(94vw, 1500px, 184svh);
+    width: var(--starfish-width);
+  }
+}
+
+@media (min-width: 861px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .starfish-panel {
+    --corner-size: var(--starfish-radius) var(--starfish-radius);
+    --corner-x: calc((var(--starfish-width) - var(--starfish-radius)) / 2);
+    /* The artwork is 2:1; centre each corner tile on its matching image corner inset. */
+    --corner-y: calc(var(--starfish-width) / 4 - var(--starfish-radius) / 2);
+    --corner-edge: transparent calc(var(--starfish-radius) - 0.5px), var(--paper, #fff) var(--starfish-radius);
+    aspect-ratio: 2.15;
+    background:
+      radial-gradient(circle at bottom right, var(--corner-edge)) calc(50% - var(--corner-x)) calc(50% - var(--corner-y)) / var(--corner-size) no-repeat fixed,
+      radial-gradient(circle at bottom left, var(--corner-edge)) calc(50% + var(--corner-x)) calc(50% - var(--corner-y)) / var(--corner-size) no-repeat fixed,
+      radial-gradient(circle at top right, var(--corner-edge)) calc(50% - var(--corner-x)) calc(50% + var(--corner-y)) / var(--corner-size) no-repeat fixed,
+      radial-gradient(circle at top left, var(--corner-edge)) calc(50% + var(--corner-x)) calc(50% + var(--corner-y)) / var(--corner-size) no-repeat fixed,
+      transparent url("../img/starfish-scroll.webp") center / var(--starfish-width) auto no-repeat fixed;
+  }
+  .starfish-scroll-art { opacity: 0; }
+}
