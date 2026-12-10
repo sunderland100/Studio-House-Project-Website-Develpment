@@ -75,6 +75,22 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".dropdown-arrow").forEach((trigger) => trigger.setAttribute("aria-expanded", "false"));
   });
 
+  // On mobile, hand just the FAQ cards to WOW. The existing observer still
+  // handles desktop and any other reveals, or acts as a fallback without WOW.
+  if (typeof window.WOW === "function" && window.matchMedia("(max-width: 760px) and (prefers-reduced-motion: no-preference)").matches) {
+    const faqCards = document.querySelectorAll(".faq-item.wow");
+    if (faqCards.length) {
+      faqCards.forEach((card) => card.classList.replace("wow", "faq-wow"));
+      new window.WOW({
+        boxClass: "faq-wow",
+        animateClass: "faq-wow-active",
+        offset: 16,
+        mobile: true,
+        live: false
+      }).init();
+    }
+  }
+
   const animated = document.querySelectorAll(".wow");
   animated.forEach((element) => element.classList.add("reveal-ready"));
   const observer = new IntersectionObserver((entries) => {
