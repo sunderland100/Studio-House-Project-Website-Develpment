@@ -75,15 +75,17 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelectorAll(".dropdown-arrow").forEach((trigger) => trigger.setAttribute("aria-expanded", "false"));
   });
 
-  // On mobile, hand just the FAQ cards to WOW. The existing observer still
-  // handles desktop and any other reveals, or acts as a fallback without WOW.
+  // Mobile uses the supplied WOW and Animate.css pair; desktop stays unchanged.
   if (typeof window.WOW === "function" && window.matchMedia("(max-width: 760px) and (prefers-reduced-motion: no-preference)").matches) {
-    const faqCards = document.querySelectorAll(".faq-item.wow");
-    if (faqCards.length) {
-      faqCards.forEach((card) => card.classList.replace("wow", "faq-wow"));
+    const headings = document.querySelectorAll(".faq-item.wow > h3");
+    if (headings.length) {
+      headings.forEach((heading) => {
+        heading.parentElement.classList.remove("wow", "fadeInLeftBig");
+        heading.classList.add("faq-wow", "fadeInLeftBig");
+      });
       new window.WOW({
         boxClass: "faq-wow",
-        animateClass: "faq-wow-active",
+        animateClass: "animated",
         offset: 16,
         mobile: true,
         live: false
